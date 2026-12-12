@@ -57,24 +57,51 @@ when you close the window. You can turn this off in Settings.
 
 1. Open the [latest release](https://github.com/damhmahdi/Kickfold-Releases/releases/latest) and download
    **`Kickfold.exe`**.
-2. Run it and choose **OK**. Kickfold installs for your Windows user only; no administrator account is needed.
-3. Windows asks **once** for permission (a UAC prompt) to trust Kickfold's right-click menu. Choose **Yes**;
+2. Run it. The first time, Windows will most likely show a blue or purple **“Windows protected your PC”**
+   window. This is expected: see [the next section](#windows-protected-your-pc) for the two clicks that get past it.
+3. Choose **OK** to install. Kickfold installs for your Windows user only; no administrator account is needed.
+4. Windows asks **once** for permission (a UAC prompt) to trust Kickfold’s right-click menu. Choose **Yes**;
    without it the menu entry cannot appear.
-4. Right-click any folder and choose **Create Project with Kickfold**.
+5. Right-click any folder and choose **Create Project with Kickfold**.
 
-The After Effects and Premiere Pro panel comes with Kickfold. To use it, open Kickfold's Settings, switch on
+The After Effects and Premiere Pro panel comes with Kickfold. To use it, open Kickfold’s Settings, switch on
 **After Effects & Premiere Pro → Integration**, and restart After Effects or Premiere Pro.
+
+### Windows protected your PC
+
+Kickfold is new and is not signed with a paid code-signing certificate, so Microsoft Defender SmartScreen does
+not recognise it yet and stops it the first time it runs. It looks like this:
+
+<table>
+  <tr>
+    <td align="center" width="50%"><b>Step 1</b>: click <b>More info</b></td>
+    <td align="center" width="50%"><b>Step 2</b>: click <b>Run anyway</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/smartscreen-step1.png" alt="Windows protected your PC: click More info"></td>
+    <td><img src="assets/smartscreen-step2.png" alt="Windows protected your PC: App Kickfold.exe, Unknown publisher, click Run anyway"></td>
+  </tr>
+</table>
+
+1. Click **More info** (under the message). Do not click *Don’t run*.
+2. Check that it says **App: Kickfold.exe**, then click **Run anyway**.
+
+Windows remembers the choice, so it asks only this once. Updates install without it.
+
+Only do this for a `Kickfold.exe` you downloaded from this repository’s
+[Releases page](https://github.com/damhmahdi/Kickfold-Releases/releases). To be sure the file is genuine, compare
+its SHA-256 with the one in the release notes; in PowerShell:
+
+```powershell
+Get-FileHash "$env:USERPROFILE\Downloads\Kickfold.exe"
+```
+
+Your browser may also ask whether to keep the download; choose **Keep**.
 
 ### Requirements
 
 - Windows 11, 64-bit
 - For the panel: After Effects or Premiere Pro 2024 or newer
-
-### Windows security notice
-
-Kickfold is not signed with a paid code-signing certificate, so Microsoft Defender SmartScreen may warn about
-`Kickfold.exe`. Download it only from this repository's [Releases page](https://github.com/damhmahdi/Kickfold-Releases/releases),
-check the SHA-256 listed in the release notes, and only then choose *More info → Run anyway*.
 
 ## Coming from ProjectNest
 
