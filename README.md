@@ -101,7 +101,7 @@ Your browser may also ask whether to keep the download; choose **Keep**.
 ### Requirements
 
 - Windows 11, 64-bit
-- For the panel: After Effects or Premiere Pro 2024 or newer
+- For the panel: After Effects or Premiere Pro 2021 or newer
 
 ## Coming from ProjectNest
 
