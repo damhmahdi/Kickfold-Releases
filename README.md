@@ -39,11 +39,11 @@ and Minimal.
 
 After Effects and Premiere Pro each keep their own bin template, or share one.
 
-**Open the new project straight away.** Turn on *Open a new file after Quick Create* in Settings, and Quick
-Create lists your installed After Effects, Premiere Pro, Photoshop and Illustrator (Ae 2025, Pr 2026…). Pick one:
+**Open the new project straight away.** If an Adobe app is installed, Quick Create lists your After Effects,
+Premiere Pro, Photoshop and Illustrator (Ae 2025, Pr 2026…), and remembers your pick for each template. Pick one:
 once the folders are made, the app opens with a new file named after the project folder, saved in the right
 subfolder. After Effects and Premiere Pro projects get their bins already in place; each template can choose
-which folder project files go in.
+which folder project files go in. Not working with Adobe apps? One switch in Settings hides all of it.
 
 **Photoshop and Illustrator canvas.** Pick the size right in Quick Create: Full HD, 4K, social posts and covers,
 print sizes (CMYK, 300 ppi) or any size in px, mm or inches. Kickfold remembers the last one for each app.
