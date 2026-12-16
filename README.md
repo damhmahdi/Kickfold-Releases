@@ -39,15 +39,21 @@ and Minimal.
 
 After Effects and Premiere Pro each keep their own bin template, or share one.
 
-**Open the new project straight away.** Turn on *Open a new project after Quick Create* in Settings, and Quick
-Create lists your installed versions (Ae 2025, Pr 2026…). Pick one: once the folders are made, the app opens with
-a new project named after the project folder, saved in the right subfolder, with its bins already in place.
+**Open the new project straight away.** Turn on *Open a new file after Quick Create* in Settings, and Quick
+Create lists your installed After Effects, Premiere Pro, Photoshop and Illustrator (Ae 2025, Pr 2026…). Pick one:
+once the folders are made, the app opens with a new file named after the project folder, saved in the right
+subfolder. After Effects and Premiere Pro projects get their bins already in place; each template can choose
+which folder project files go in.
+
+**Photoshop and Illustrator canvas.** Pick the size right in Quick Create: Full HD, 4K, social posts and covers,
+print sizes (CMYK, 300 ppi) or any size in px, mm or inches. Kickfold remembers the last one for each app.
 
 **Fast and light.** One small program (about 3 MB). It opens instantly from the right-click menu, uses no CPU while
 it waits in the background, and needs no graphics card.
 
 **Updates itself.** Kickfold checks for a new version once a day, checks that it is genuine, and switches to it
-when you close the window. You can turn this off in Settings.
+when you close the window. When an update is waiting, a green dot shows on Settings and Quick Create offers
+**Update** in one click. You can turn automatic updates off in Settings; Kickfold then only lets you know.
 
 <p align="center">
   <img src="assets/settings.png" width="300" alt="Kickfold Settings">
