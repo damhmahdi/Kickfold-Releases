@@ -23,8 +23,14 @@
 ## Features
 
 **Create from the right-click menu.** In File Explorer, right-click any folder, or empty space inside one, and
-choose **Create Project with Kickfold**. Type the project name, pick a template, press Enter. Every folder of the
+choose **Kickfold › Create Project**. Type the project name, pick a template, press Enter. Every folder of the
 template is made in one go, named the way you want.
+
+**Clean up a finished project.** Right-click a project folder and choose **Kickfold › Clean Up Project**. Kickfold
+finds what After Effects and Premiere Pro made on their own (previews, auto-saves, media cache, proxies) and shows
+how much space each takes. Tick what goes, then move it to the Recycle Bin or delete it for good. Your footage,
+project files and exports are never touched. Switch on **Make a zip** for one file of the whole project, read back
+and checked, for a backup drive or a client.
 
 **Templates that fit your work.** A template is a folder tree plus the details you fill in each time (client,
 date, version…) and a pattern for the project's name. Add, edit, duplicate and reorder templates, choose your
@@ -36,6 +42,7 @@ and Minimal.
 - **Click** the icon to make all the bins of your bin template and file the selected items into them.
 - **Shift+click** to make only the bins your selection needs.
 - **Ctrl+click** to choose another bin template.
+- **Alt+click** to import the new files in the project folder, each into the right bin.
 
 After Effects and Premiere Pro each keep their own bin template, or share one.
 
@@ -48,7 +55,7 @@ which folder project files go in. Not working with Adobe apps? One switch in Set
 **Photoshop and Illustrator canvas.** Pick the size right in Quick Create: Full HD, 4K, social posts and covers,
 print sizes (CMYK, 300 ppi) or any size in px, mm or inches. Kickfold remembers the last one for each app.
 
-**Fast and light.** One small program (about 3 MB). It opens instantly from the right-click menu, uses no CPU while
+**Fast and light.** One small program (about 4 MB). It opens instantly from the right-click menu, uses no CPU while
 it waits in the background, and needs no graphics card.
 
 **Updates itself.** Kickfold checks for a new version once a day, checks that it is genuine, and switches to it
@@ -68,7 +75,7 @@ when you close the window. When an update is waiting, a green dot shows on Setti
 3. Choose **OK** to install. Kickfold installs for your Windows user only; no administrator account is needed.
 4. Windows asks **once** for permission (a UAC prompt) to trust Kickfold’s right-click menu. Choose **Yes**;
    without it the menu entry cannot appear.
-5. Right-click any folder and choose **Create Project with Kickfold**.
+5. Right-click any folder and choose **Kickfold › Create Project**.
 
 The After Effects and Premiere Pro panel comes with Kickfold. To use it, open Kickfold’s Settings, switch on
 **After Effects & Premiere Pro → Integration**, and restart After Effects or Premiere Pro.
