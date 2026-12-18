@@ -33,6 +33,35 @@ how much space each takes. Tick what goes, then move it to the Recycle Bin or de
 project files and exports are never touched. Switch on **Make a zip** for one file of the whole project, read back
 and checked, for a backup drive or a client.
 
+**Every project in one place.** Open the **Projects** page with the Projects button at the top of Kickfold, or *Kickfold Projects* in the Start menu.
+It lists every project in the folders you choose (whole drives too) with its size, what can be freed and when you
+last worked on it. Give each project a status (Active, In review, Delivered, On hold), a client and a due date,
+then filter, search and sort. Delivered projects you haven't touched for three months are marked
+*Ready to archive*. Open the folder or the project in After Effects or Premiere Pro straight from the list.
+
+<p align="center">
+  <img src="assets/projects.png" width="560" alt="Kickfold Projects page: every project with its status, client, due date, size and what can be freed">
+</p>
+
+**Clean up all projects at once.** Click **Clean up all…** at the top of the Projects page. Tick what goes
+(previews, auto-saves, media cache, proxies) and which projects, then send it all to the Recycle Bin or delete it
+for good. Projects open in After Effects or Premiere Pro are left alone. Projects you worked on in the last few
+days start unticked, because their auto-saves may still be useful.
+
+<p align="center">
+  <img src="assets/clean-up-all.png" width="560" alt="Clean up all projects: what goes, where it goes, and which projects">
+</p>
+
+**Find files gone missing.** A project whose After Effects or Premiere Pro file looks for files that aren't there
+shows **⚠ files not found**. Only files a comp or sequence actually uses are counted, and each shows where it's
+used. Click it to see where files of those names are on your PC, with their folder, size and date. Open one to
+check it, choose the right one, and **Put back** copies it to where the project looks. The original stays where it
+is, and nothing is ever copied over another file.
+
+<p align="center">
+  <img src="assets/files-not-found.png" width="560" alt="Files not found: where each missing file is used, and where files of that name are on this PC">
+</p>
+
 **Templates that fit your work.** A template is a folder tree plus the details you fill in each time (client,
 date, version…) and a pattern for the project's name. Add, edit, duplicate and reorder templates, choose your
 default, or start from the built-in ones: General Studio, Commercial Motion Graphics, Video Post-Production
