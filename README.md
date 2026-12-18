@@ -5,9 +5,10 @@
 <h1 align="center">Kickfold</h1>
 
 <p align="center">
-  <b>Kick off every project with the same clean folders.</b><br>
+  <b>Start, track and tidy every project.</b><br>
   Right-click a folder, pick a template, and your whole project structure is ready,
   with After Effects and Premiere Pro projects already sorted into bins.
+  Then see every project in one place: its status, the space you can free and any files gone missing.
 </p>
 
 <p align="center">
